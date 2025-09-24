@@ -1,6 +1,7 @@
 
 import React from "react";
-
+import ChartPie from "../ChartPie/ChartPie";
+import D3Pie from "../D3Pie/D3Pie";
 function HomePage() {
   return (
     <main className="center" id="main">
@@ -66,18 +67,12 @@ function HomePage() {
             </article>
     
             <article>
-                <h2>Chart</h2>
-                <p>
-
-                    <canvas id="myChart" width="400" height="400" aria-describedby="chart-description"></canvas>
-                </p>
-
+                <h2>Chart.js Pie Chart</h2>
+                <ChartPie/>
             </article>
             <article>
-                <h2>Chart (D3.js)</h2>
-                <p>
-                    <div id="d3chart"></div>
-                </p>
+                <h2>D3.js Pie Chart</h2>
+                <D3Pie/>
             </article>
 
         </div>
